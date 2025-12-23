@@ -1,0 +1,8 @@
+1BDKASC
+
+MAE: 0.1028
+MSE: 0.1778
+RMSE: 0.4216
+R-squared: 0.9990
+
+
